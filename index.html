@@ -1,0 +1,21 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<title>Mercadinho Balaiada</title>
+<meta name="claude:search" content="Loja online do Mercadinho Balaiada: o cliente escolhe produtos, monta o carrinho e envia o pedido pelo WhatsApp. Tem área do gerente para fotos e preços.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><button id="bUser" class="ic" aria-label="Área do gerente">👤<small>Gerente</small></button>
+<img src="img/logo.png" alt="Mercadinho Balaiada, comprar nunca foi tão fácil">
+<button id="bCart" class="ic" aria-label="Abrir carrinho">🛒<small id="cTot">R$ 0,00</small><b id="cQtd">0</b></button></header>
+<div class="trama"></div>
+<p class="frete">Entrega em Caxias/MA: R$ 7,00. <strong>Grátis a partir de R$ 50,00.</strong></p>
+<main><div id="gBar" hidden></div>
+<input id="busca" type="search" placeholder="Buscar produto" aria-label="Buscar produto">
+<nav id="cats"></nav><div id="lista"></div>
+<p class="leg">Venda de bebidas alcoólicas proibida para menores de 18 anos.</p></main>
+<dialog id="dCart"><button class="x">✕</button><h2>Seu carrinho</h2><div id="itens"></div><div id="totais"></div>
+<div id="campos"><input id="nome" placeholder="Seu nome"><input id="end" placeholder="Rua, número e bairro (Caxias/MA)">
+<select id="pag"><option>Pix</option><option>Dinheiro</option><option>Cartão</option></select>
+<input id="obs" placeholder="Troco ou observação (opcional)">
+<p id="erro" role="alert"></p><a id="zap" class="btn" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a></div></dialog>
+<dialog id="dUser"><button class="x">✕</button><h2>Área do gerente</h2><input id="senha" type="password" placeholder="Senha"><p id="sErro" role="alert"></p><button id="entrar" class="btn">Entrar</button></dialog>
+<script src="dados.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,31 @@
+@import url(https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap);
+:root{--azul:#0a3478;--palha:#f2b632;--fundo:#eef2f8;--card:#fff;--txt:#101010;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--fundo);color:var(--txt);font-family:Montserrat,system-ui,sans-serif}
+header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;padding:12px;background:#fff}
+header img{height:clamp(110px,20vw,170px)}
+.ic{position:relative;justify-self:start;border:0;background:none;font-size:30px;cursor:pointer;color:var(--azul)}
+#bCart{justify-self:end}.ic small{display:block;font:600 12px Montserrat,sans-serif}
+.ic b{position:absolute;top:-4px;right:0;background:var(--palha);color:#000;border-radius:20px;font-size:13px;padding:1px 7px}
+.trama{height:18px;background:repeating-linear-gradient(90deg,var(--azul) 0 34px,#fff 34px 38px) 0 0/76px 7px repeat-x,repeating-linear-gradient(90deg,var(--azul) 0 34px,#fff 34px 38px) 38px 11px/76px 7px repeat-x,#fff}
+.frete{margin:0;padding:10px;text-align:center;background:var(--palha)}
+main{max-width:1100px;margin:auto;padding:16px}
+input,select{width:100%;padding:12px;margin:4px 0;border:2px solid #c5d0e3;border-radius:10px;font:inherit;background:#fff;color:#000}
+nav{display:flex;gap:8px;overflow-x:auto;padding:8px 0}
+nav button{white-space:nowrap;padding:8px 16px;border:2px solid var(--azul);border-radius:30px;background:#fff;color:var(--azul);font:600 14px Montserrat,sans-serif;cursor:pointer}
+nav .on{background:var(--azul);color:#fff}
+#lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
+article{background:var(--card);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.foto{aspect-ratio:1;display:grid;place-items:center;font-size:48px;background:var(--fundo);border-radius:8px;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:contain;background:#fff}
+h3{font-size:13px;font-weight:600;margin:0;flex:1}.preco{font-size:20px;font-weight:800;color:var(--azul)}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;border:0;border-radius:10px;padding:12px;background:var(--azul);color:#fff;font:600 14px Montserrat,sans-serif;cursor:pointer}
+#zap{background:#0b7a3b}
+dialog{width:min(440px,94vw);max-height:90vh;border:0;border-radius:16px;padding:18px}
+dialog::backdrop{background:#0a1b3caa}.x{float:right;border:0;background:none;font-size:20px;cursor:pointer}
+.it{display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #ddd;font-size:13px}.it span{flex:1}
+.it button{width:30px;height:30px;border-radius:8px;border:1px solid var(--azul);background:#fff;color:#000}
+#totais p{display:flex;justify-content:space-between;margin:6px 0}
+[role=alert]{color:#b00020;margin:4px 0}.leg{font-size:12px;text-align:center;margin-top:24px}
+#gBar{background:#fff;border:3px dashed var(--azul);border-radius:12px;padding:12px;margin-bottom:12px}
+#gBar .btn{margin-top:8px}
