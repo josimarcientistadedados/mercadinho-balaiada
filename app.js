@@ -3,7 +3,7 @@ const $=i=>document.getElementById(i);
 const ler=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
 const gravar=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
 let dados=window.DADOS, rascunho=ler('bal_rascunho',null);
-if(rascunho&&rascunho.versao===dados.versao){rascunho.whatsapp||=dados.whatsapp;dados=rascunho}
+if(rascunho&&rascunho.versao===dados.versao){if(!rascunho.whatsapp||rascunho.whatsapp==='559998520756')rascunho.whatsapp=dados.whatsapp;dados=rascunho}
 let carrinho=ler('bal_carrinho',{}), gerente=false, cat='Todos';
 const R=v=>'R$ '+v.toFixed(2).replace('.',',');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
